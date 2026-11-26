@@ -1,0 +1,27 @@
+﻿# Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Local machine config (contains SDK path)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Logs / captures
+*.log
+captures/
