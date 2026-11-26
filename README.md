@@ -7,6 +7,16 @@ Kotlin + Jetpack Compose，单 Activity、两个 Tab（发现 / 搜索）+ 全�
 > 各图源接口规格、架构硬约束、已知问题与缺口、调试命令、交接自检清单。
 > 原「搜图神器」APK 的图源清单与迁移对照在 [SOURCES.md](SOURCES.md)。
 
+## 软件截图
+
+| 首页（暗色） | 首页（亮色） |
+| --- | --- |
+| ![首页·暗色](screenshots/01-home-dark.jpg) | ![首页·亮色](screenshots/02-home-light.jpg) |
+
+| 搜索（默认堆糖） | 全屏预览 | 套图浏览页 |
+| --- | --- | --- |
+| ![搜索](screenshots/03-search.jpg) | ![预览](screenshots/04-preview.jpg) | ![套图](screenshots/05-album.jpg) |
+
 ## 2.2 做了什么
 
 **首页完全对齐参考图 / 原 App 的结构**：
